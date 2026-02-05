@@ -1,0 +1,19 @@
+---
+apiVersion: "kafka.jikkou.io/v1beta2"
+kind: "KafkaTopic"
+metadata:
+  name: "person"
+spec:
+  partitions: 1
+  replicas: 1
+
+---
+apiVersion: "schemaregistry.jikkou.io/v1beta2"
+kind: "SchemaRegistrySubject"
+metadata:
+  name: "person-value"
+spec:
+  schemaType: AVRO
+  compatibilityLevel: FULL_TRANSITIVE
+  schema:
+    $ref: "person.v1.avsc"

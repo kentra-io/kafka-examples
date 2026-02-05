@@ -1,0 +1,23 @@
+{
+  "type": "record",
+  "name": "PersonV1",
+  "namespace": "workshop.exercises.kafka.schemas.model",
+  "fields": [
+    {
+      "name": "uuid",
+      "type": "string"
+    },
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "age",
+      "type": [
+        "null",
+        "int"
+      ],
+      "default": null
+    }
+  ]
+}
